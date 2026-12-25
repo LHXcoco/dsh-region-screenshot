@@ -1,0 +1,68 @@
+{
+  "name": "dsh-region-screenshot",
+  "version": "0.1.1",
+  "description": "Region screenshots for the DeepSeek Harness composer, with keep-window and temporarily-minimize modes.",
+  "type": "module",
+  "license": "MIT",
+  "author": "LHXcoco",
+  "homepage": "https://github.com/LHXcoco/dsh-region-screenshot#readme",
+  "bugs": {
+    "url": "https://github.com/LHXcoco/dsh-region-screenshot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LHXcoco/dsh-region-screenshot.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "host",
+    "cordis.patch.yml",
+    "native",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11",
+    "dsh": "^0.3.0-rc.5"
+  },
+  "scripts": {
+    "test": "node --test tests/host.test.mjs tests/client.test.mjs",
+    "check": "node scripts/check-package.mjs",
+    "verify": "npm run check && npm test"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "screenshot",
+    "windows"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  }
+}

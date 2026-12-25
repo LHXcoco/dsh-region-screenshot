@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a problem with Region Screenshot for DeepSeek Harness
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not attach screenshots containing private information."
+  - type: input
+    id: dsh
+    attributes:
+      label: DSH version
+      placeholder: "0.3.0-rc.5"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Capture mode
+      options:
+        - Include DSH window
+        - Minimize DSH temporarily
+        - Both / not mode-specific
+        - Menu or installation
+    validations:
+      required: true
+  - type: textarea
+    id: display
+    attributes:
+      label: Display layout
+      description: Number of monitors, resolutions, and scaling percentages.
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, expected result, actual result, and any visible notice text.
+    validations:
+      required: true

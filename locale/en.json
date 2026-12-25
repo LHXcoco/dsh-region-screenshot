@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Region screenshot",
+    "description": "Choose Screenshot from the composer's plus menu, pick whether to keep or temporarily minimize the DSH window, then drag a screen region. Releasing the mouse adds a PNG attachment to the conversation that launched it without sending or rewriting the draft. Local Windows Desktop only. Screenshots do not touch the system clipboard or leave the machine unless you send the message normally."
+  }
+}
